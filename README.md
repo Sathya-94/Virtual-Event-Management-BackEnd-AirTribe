@@ -90,7 +90,7 @@ Authorization: Bearer <JWT>
 ## Testing
 - Run tests (tap + supertest):
 ```bash
-npm test
+npm run test
 ```
 
 ## Data Storage
